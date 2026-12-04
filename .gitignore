@@ -1,0 +1,19 @@
+# Entornos virtuales y cachés de Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Archivos de respaldo temporales o locales
+*.db-journal
+*.sqlite3-journal
+consultas_backup.db
+
+# Variables de entorno y editores
+.env
+.vscode/
+.idea/
